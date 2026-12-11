@@ -1,8 +1,10 @@
-	z
+
 ## Yapılanlar
-* `Gunluk` klasörüne [[Gunluk 10.12.2026]] ve bugünün çalışma notu eklendi.
+* Obsidian kasası ve klasör yapısı (`Giris`, `Gunluk`, `Kavramlar`, `Sablonlar`, `Uygulamalar`) oluşturuldu.
+* [[HTML-Temelleri]], [[CSS-Temelleri]] ve [[Sematik-HTML]] notları yazıldı ve birbirine bağlandı.
+* `.gitignore` dosyası eklendi ve yerel Git deposu (`git init`) başlatıldı.
+* İlk sürüm GitHub deposuna (`main` dalına) gönderildi.
 
-* `Kavramlar` klasörüne [[Box-Model]], [[Flexbox]] ve [[JavaScript-Temelleri]] notları eklendi.
-* `Uygulamalar` klasörüne [[Basit-Kart-Uygulamasi]] notu eklendi ve diğer kavram notlarıyla ilişkilendirildi.
-* `Gunluk` klasöründe [[Gunluk 10.12.2026]] ve bugünün çalışma kaydı güncellendi.
-
+## Karşılaşılan Sorun ve Çözüm
+* **Sorun:** PowerShell'de `git` komutu tanınmadı ve ilk `git push` sırasında henüz commit alınmadığı için hata verdi.
+* **Çözüm:** Git kurulumu tamamlanıp yeni terminal açıldı; `git add .` ve `git commit` sonrası `git push -u origin main` ile gönderim tamamlandı.
