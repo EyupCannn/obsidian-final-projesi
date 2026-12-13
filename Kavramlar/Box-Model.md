@@ -13,7 +13,6 @@ CSS'te her HTML öğesi dikdörtgen bir kutu olarak ele alınır ve bu kutu içe
   margin: 12px;
 }
 ```
-
 ## İlgili Notlar
 
 - [[CSS-Temelleri]]
