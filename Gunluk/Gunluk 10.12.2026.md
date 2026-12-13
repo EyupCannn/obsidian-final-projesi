@@ -1,5 +1,3 @@
-# 10.12.2026 Çalışma Günlüğü
-
 ## Yapılanlar
 * Obsidian kasası ve klasör yapısı (`Giris`, `Gunluk`, `Kavramlar`, `Sablonlar`, `Uygulamalar`) oluşturuldu.
 * [[HTML-Temelleri]], [[CSS-Temelleri]] ve [[Sematik-HTML]] notları yazıldı ve birbirine bağlandı.
