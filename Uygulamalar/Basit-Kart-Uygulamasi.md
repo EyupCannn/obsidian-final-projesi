@@ -29,6 +29,10 @@ CSS
 }
 ```
 
+## Çıktı
+
+![[Pasted image 20261214092632.png]]
+
 ## İlgili Notlar
 
 - [[HTML-Temelleri]]
@@ -36,5 +40,6 @@ CSS
 - [[Box-Model]]
 - [[Flexbox]]
 - [[JavaScript-Temelleri]]
+- [[CSS-Temelleri]]
 
 #uygulama #html #css

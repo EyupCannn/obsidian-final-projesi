@@ -9,7 +9,7 @@ Semantik (anlamsal) HTML, sayfadaki bölümlerin yalnızca görünümünü deği
 </header>
 <main>
   <article>
-    <h2>Semantik Etiketler</h2>
+    <h2>Sematik Etiketler</h2>
     <p>Anlamlı etiketler sayfa yapısını netleştirir.</p>
   </article>
 </main>
