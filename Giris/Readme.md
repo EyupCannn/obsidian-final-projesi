@@ -1,4 +1,4 @@
-# Web Geliştirme Dijital Bahçesi
+# Web Geliştirme
 
 Bu Obsidian kasası, temel web geliştirme kavramlarını birbirine bağlı (`[[bağlantı]]`) notlar halinde düzenlemek, küçük bir uygulama örneğiyle pekiştirmek ve çalışma sürecini Git/GitHub üzerinden sürüm kontrollü şekilde yönetmek için oluşturuldu.
 

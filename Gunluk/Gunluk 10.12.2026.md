@@ -6,4 +6,4 @@
 
 ## Karşılaşılan Sorun ve Çözüm
 * **Sorun:** PowerShell'de `git` komutu tanınmadı ve ilk `git push` sırasında henüz commit alınmadığı için hata verdi.
-* **Çözüm:** Git kurulumu tamamlanıp yeni terminal açıldı; `git add .` ve `git commit` sonrası `git push -u origin main` ile gönderim tamamlandı.
+* **Çözüm:** Git kurulumu tamamlanıp yeni terminal açıldı; `git add .` ve `git commit` sonrası `git push ` ile gönderim tamamlandı.
